@@ -24,10 +24,13 @@ Profissional em transição para **Engenharia de Dados**, certificado como **Dat
 
 ---
 
-### Projetos de Dados em Destaque
+### Projetos em Destaque
 
 | Projeto | Foco | Descrição | Stack Principal |
 | :--- | :--- | :--- | :--- |
+| **[REFORTAX](https://refortax.com.br)** `refortax.com.br` | Plataforma Web & Dados Fiscais | Plataforma desenvolvida em parceria para apoiar a transição da Reforma Tributária do Consumo: consulta a +10.500 códigos NCM/TIPI, calculadora de formação de preço com exportação em PDF, comparativo híbrido × unificado, ranking de fornecedores e isolamento multi-tenant via RLS. | `Python` `Flask` `TypeScript` `React` `Supabase` `PostgreSQL` |
+| **Extensão NF-e e CT-e (DF-e)** | Extensão Chrome & DF-e | Extensão Manifest V3 em JavaScript puro para download em lote de XMLs da SEFAZ Nacional (por chave de acesso ou período) com certificado A1/A3, geração própria de DANFE/DACTE em PDF, base local em IndexedDB, painel analítico de impostos, alertas fiscais e estimativa de créditos. | `JavaScript` `Chrome MV3` `IndexedDB` `SEFAZ` `XML` `PDF` |
+| **Extensão NFS-e Nacional (ADN)** | Extensão Chrome & ADN | Extensão Manifest V3 integrada ao Ambiente de Dados Nacional (ADN) para download incremental (via NSU) de NFS-e emitidas, tomadas e intermediário para matriz e filiais, com geração própria de DANFSe em PDF, exportação em ZIP/CSV e painel analítico de ISS e retenções. | `JavaScript` `Chrome MV3` `IndexedDB` `ADN` `XML` `PDF` |
 | **[Compras Públicas do Brasil](https://github.com/EDIMILSONDACUNHANOGUEIRA/projeto-compras-publicas)** `Público` | Pipeline ETL & Análise | Extração de contratações da API de Dados Abertos (PNCP / Lei 14.133), validação e deduplicação, carga em SQLite, consultas SQL analíticas, testes automatizados e dashboard interativo em Streamlit. | `Python` `Pandas` `SQLite` `Streamlit` `Pytest` |
 | **CND Monitor** | Ingestão Multi-Fonte | Coleta semanal agendada de certidões em 27 portais SEFAZ, Receita Federal e prefeituras, com armazenamento de PDFs, alertas por e-mail e painel multi-tenant. | `Python` `Playwright` `APScheduler` `FastAPI` `PostgreSQL` |
 | **Jornal Tributário** | Coleta & Busca Vetorial | Pipeline que coleta e classifica automaticamente atualizações legislativas federais, estaduais e municipais a partir do INLABS e do Querido Diário. | `Python` `FastAPI` `APScheduler` `Supabase` `pgvector` |
@@ -53,11 +56,11 @@ Profissional em transição para **Engenharia de Dados**, certificado como **Dat
 
 | Área | Tecnologias & Práticas |
 | :--- | :--- |
-| **Linguagens & Dados** | `Python` · `SQL Avançado` · `Pandas` · `PL/pgSQL` |
+| **Linguagens & Dados** | `Python` · `SQL Avançado` · `Pandas` · `PL/pgSQL` · `TypeScript` · `JavaScript` |
 | **Engenharia de Dados** | `Pipelines ETL` · `Web Scraping` · `Modelagem` · `Orquestração` · `Batch & Streaming` · `Data Lake & DW` |
 | **Cloud & Big Data** | `Google Cloud (GCP)` · `BigQuery` · `Dataflow` · `Pub/Sub` · `Databricks` |
-| **Bancos & Formatos** | `PostgreSQL` · `Supabase` · `pgvector` · `SQLite` · `APIs REST` · `JSON` · `CSV` · `XML` |
-| **Ferramentas** | `FastAPI` · `Playwright` · `BeautifulSoup` · `SQLAlchemy` · `Streamlit` · `Pytest` · `Git/GitHub` · `Jupyter` |
+| **Bancos & Formatos** | `PostgreSQL` · `Supabase` · `pgvector` · `SQLite` · `IndexedDB` · `APIs REST` · `JSON` · `CSV` · `XML` |
+| **Ferramentas & Web** | `FastAPI` · `Flask` · `React` · `Chrome Extensions (MV3)` · `Playwright` · `BeautifulSoup` · `SQLAlchemy` · `Streamlit` · `Pytest` · `Git/GitHub` · `Jupyter` |
 
 ---
 
